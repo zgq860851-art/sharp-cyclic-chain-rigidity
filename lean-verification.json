@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-12-13T15:40:38.214923+00:00",
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "Rigidity.lean"
+  ],
+  "source": "Rigidity.lean",
+  "sourceSHA256": "4a51814b39736205948422687013ff765dbc6ed4747cb713f280340aedf5a6e2",
+  "toolchain": "leanprover/lean4:v4.28.0",
+  "exitCode": 0,
+  "passed": true,
+  "stdout": "'CyclicRigidity.energyEdge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CyclicRigidity.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CyclicRigidity.cyclicBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "stderr": "",
+  "scope": "Finite-period lower bound. The sharpness construction and limit are proved in the written note."
+}
